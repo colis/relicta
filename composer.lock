@@ -202,15 +202,15 @@
         },
         {
             "name": "wpackagist-plugin/cookie-law-info",
-            "version": "3.5.10",
+            "version": "3.6.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/cookie-law-info/",
-                "reference": "tags/3.5.10"
+                "reference": "tags/3.6.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/cookie-law-info.3.5.10.zip"
+                "url": "https://downloads.wordpress.org/plugin/cookie-law-info.3.6.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -850,12 +850,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/WordPress/WordPress-Coding-Standards.git",
-                "reference": "2e453c5a47b02bf249ca88de45faaa5e27de77bb"
+                "reference": "a36a4b4d41523198424277ccbca2aafe69bab897"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WordPress/WordPress-Coding-Standards/zipball/2e453c5a47b02bf249ca88de45faaa5e27de77bb",
-                "reference": "2e453c5a47b02bf249ca88de45faaa5e27de77bb",
+                "url": "https://api.github.com/repos/WordPress/WordPress-Coding-Standards/zipball/a36a4b4d41523198424277ccbca2aafe69bab897",
+                "reference": "a36a4b4d41523198424277ccbca2aafe69bab897",
                 "shasum": ""
             },
             "require": {
@@ -909,8 +909,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-20T22:52:08+00:00",
-            "published-time": "2026-11-20T22:52:13+00:00"
+            "time": "2026-12-05T23:47:16+00:00",
+            "published-time": "2026-12-05T23:47:20+00:00"
         },
         {
             "name": "wpackagist-plugin/query-monitor",
