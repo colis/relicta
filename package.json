@@ -40,8 +40,8 @@
 		"@wordpress/eslint-plugin": "^29.0.0",
 		"@wordpress/scripts": "^37.3",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.3",
-		"sass": "^1.108.2",
+		"lint-staged": "^17.7.0",
+		"sass": "^1.109.0",
 		"sass-loader": "^17.1.1"
 	},
 	"engines": {
