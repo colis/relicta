@@ -2,12 +2,14 @@
 SPACING FUNCTIONS
 ========================================================================== */
 
+@use "../../00-settings/spacings";
+
 /**
  * Generates the value for a spacing by multiplying
  * the global baseline with the given ratio.
  *
  * USAGE:
- * margin-bottom: spacing(10);
+ * margin-bottom: spacings.spacing(10);
  *
  * NOTE:
  * Please use spacing variables if applicable.
@@ -16,5 +18,5 @@ SPACING FUNCTIONS
  */
 @function spacing( $ratio ) {
 
-	@return $global-baseline * $ratio;
+	@return spacings.$global-baseline * $ratio;
 }

@@ -2,35 +2,38 @@
 GRID
 ========================================================================== */
 
+@use "../../00-settings/grid";
+@use "breakpoints";
+
 @mixin grid_container {
 	margin-left: auto;
 	margin-right: auto;
-	max-width: $grid-width-full;
-	padding-left: $grid-gutter;
-	padding-right: $grid-gutter;
+	max-width: grid.$grid-width-full;
+	padding-left: grid.$grid-gutter;
+	padding-right: grid.$grid-gutter;
 	position: relative;
 	width: 100%;
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		padding-left: var(--spacing-s);
 		padding-right: var(--spacing-s);
 	}
 }
 
 @mixin grid_container__medium {
-	max-width: $grid-width-medium;
+	max-width: grid.$grid-width-medium;
 }
 
 @mixin grid_container__small {
-	max-width: $grid-width-small;
+	max-width: grid.$grid-width-small;
 }
 
 @mixin grid_container__x-small {
-	max-width: $grid-width-x-small;
+	max-width: grid.$grid-width-x-small;
 }
 
 @mixin grid_container__narrow {
-	max-width: $grid-width-narrow;
+	max-width: grid.$grid-width-narrow;
 }
 
 @mixin grid_container__negative {

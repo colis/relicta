@@ -2,6 +2,8 @@
 IMAGES
 ========================================================================== */
 
+@use "sass:string";
+
 /**
  * Fit an image to its container
  */
@@ -19,7 +21,7 @@ IMAGES
 	@if $url {
 		background-image: url($url);
 	}
-	background-position: unquote($position);
+	background-position: string.unquote($position);
 	background-repeat: no-repeat;
-	background-size: unquote($size);
+	background-size: string.unquote($size);
 }

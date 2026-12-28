@@ -2,6 +2,9 @@
 BLOCK OVERRIDE STYLES
 ========================================================================== */
 
+@use "../00-settings/grid";
+@use "../01-tools/mixins/breakpoints";
+
 .block-editor {
 	// Alignment.
 
@@ -47,7 +50,7 @@ BLOCK OVERRIDE STYLES
 
 	// Group block.
 	.wp-block-group__inner-container {
-		max-width: $grid-width-full;
+		max-width: grid.$grid-width-full;
 		margin: 0 auto;
 	}
 
@@ -59,7 +62,7 @@ BLOCK OVERRIDE STYLES
 			&:hover,
 			&:focus {
 
-				@include for-tablet-landscape-up {
+				@include breakpoints.for-tablet-landscape-up {
 
 					.wp-block-cover__gradient-background {
 						opacity: 0;

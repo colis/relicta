@@ -2,6 +2,8 @@
 GRAVITY FORMS
 ========================================================================== */
 
+@use "../01-tools/mixins/reset";
+
 .gform_body {
 
 	input[type="text"],
@@ -23,7 +25,7 @@ GRAVITY FORMS
 
 	input[type="submit"] {
 
-		@include reset_appearance;
+		@include reset.reset_appearance;
 		background-color: var(--color-deep-cerulean);
 		border: none;
 		color: var(--color-white);

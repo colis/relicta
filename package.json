@@ -37,12 +37,12 @@
 		"url": "https://github.com/colis/relicta"
 	},
 	"devDependencies": {
-		"@wordpress/eslint-plugin": "^29.0.0",
-		"@wordpress/scripts": "^37.3",
+		"@wordpress/eslint-plugin": "^30.0.1",
+		"@wordpress/scripts": "^38.0",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.7.0",
-		"sass": "^1.109.0",
-		"sass-loader": "^17.1.1"
+		"lint-staged": "^17.7.1",
+		"sass": "^2.3.0",
+		"sass-loader": "^17.2.0"
 	},
 	"engines": {
 		"node": ">=14.0.0"

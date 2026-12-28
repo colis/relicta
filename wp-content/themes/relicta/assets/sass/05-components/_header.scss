@@ -2,6 +2,9 @@
 HEADER
 ========================================================================== */
 
+@use "../01-tools/mixins/breakpoints";
+@use "../01-tools/mixins/reset";
+
 .c-header {
 	padding-top: var(--spacing-s);
 	position: absolute;
@@ -17,7 +20,7 @@ HEADER
 
 	body.admin-bar &.sticky {
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			top: unset;
 		}
 	}
@@ -25,7 +28,7 @@ HEADER
 	html.navigation-open & {
 		background-color: rgba(0, 52, 89, 0.9);
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			background-color: unset;
 		}
 	}
@@ -43,12 +46,12 @@ HEADER
 
 .c-menu-button {
 
-	@include reset_button_element;
+	@include reset.reset_button_element;
 	cursor: pointer;
 	height: 30px;
 	width: 30px;
 
-	@include for-tablet-portrait-up {
+	@include breakpoints.for-tablet-portrait-up {
 		display: none;
 	}
 }
@@ -112,7 +115,7 @@ HEADER
 	visibility: hidden;
 	width: 100%;
 
-	@include for-tablet-portrait-up {
+	@include breakpoints.for-tablet-portrait-up {
 		height: unset;
 		position: unset;
 		top: unset;
@@ -122,7 +125,7 @@ HEADER
 
 	&__menu-wrapper {
 
-		@include reset_list_style;
+		@include reset.reset_list_style;
 		display: flex;
 		flex-direction: column;
 		gap: var(--spacing-l);
@@ -130,7 +133,7 @@ HEADER
 		text-align: right;
 		text-transform: uppercase;
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			flex-direction: row;
 			padding-right: unset;
 			text-align: left;
@@ -143,7 +146,7 @@ HEADER
 		opacity: 0.9;
 		visibility: visible;
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			background-color: unset;
 			opacity: unset;
 		}

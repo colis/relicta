@@ -2,6 +2,8 @@
 HTML
 ========================================================================== */
 
+@use "../01-tools/mixins/breakpoints";
+
 html {
 	scroll-behavior: smooth;
 }
@@ -12,7 +14,7 @@ html {
 	height: 280px;
 	margin: -280px 0 0;
 
-	@include for-tablet-portrait-up {
+	@include breakpoints.for-tablet-portrait-up {
 		height: 80px;
 		margin: -80px 0 0;
 	}
