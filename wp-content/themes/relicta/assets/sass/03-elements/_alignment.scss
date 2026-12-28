@@ -2,10 +2,13 @@
 ALIGNMENT
 ========================================================================== */
 
+@use "../01-tools/mixins/breakpoints";
+@use "../01-tools/mixins/grid";
+
 .alignleft,
 .alignright {
 
-	@include up-to-tablet-landscape {
+	@include breakpoints.up-to-tablet-landscape {
 		display: block;
 		float: none;
 	}
@@ -13,5 +16,5 @@ ALIGNMENT
 
 .alignfull {
 
-	@include grid_container__negative;
+	@include grid.grid_container__negative;
 }

@@ -2,6 +2,8 @@
 PARAGRAPHS
 ========================================================================== */
 
+@use "../01-tools/mixins/typography";
+
 p {
 
 	&:empty {
@@ -21,15 +23,15 @@ p {
 
 .has-small-font-size {
 
-	@include font_prop_small;
+	@include typography.font_prop_small;
 }
 
 .has-medium-font-size {
 
-	@include font_prop_medium;
+	@include typography.font_prop_medium;
 }
 
 .has-large-font-size {
 
-	@include font_prop_large;
+	@include typography.font_prop_large;
 }

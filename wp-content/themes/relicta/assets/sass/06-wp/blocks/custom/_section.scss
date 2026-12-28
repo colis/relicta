@@ -2,6 +2,10 @@
 SECTION BLOCK
 ========================================================================== */
 
+@use "../../../01-tools/mixins/breakpoints";
+@use "../../../01-tools/mixins/grid";
+@use "../../../01-tools/mixins/reset";
+
 section.wp-block-group {
 	margin-top: var(--spacing-xxl);
 	margin-bottom: var(--spacing-xxl);
@@ -14,7 +18,7 @@ section.wp-block-group {
 		h2,
 		p {
 
-			@include reset_all;
+			@include reset.reset_all;
 		}
 
 		h2 {
@@ -22,12 +26,12 @@ section.wp-block-group {
 			font-weight: var(--font-weight-primary-bold);
 			text-align: center;
 
-			@include for-tablet-portrait-up {
+			@include breakpoints.for-tablet-portrait-up {
 				font-size: 64px;
 				text-align: left;
 			}
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				font-size: 92px;
 			}
 		}
@@ -37,7 +41,7 @@ section.wp-block-group {
 			font-weight: var(--font-weight-primary-medium);
 			line-height: 1.5;
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				font-size: var(--font-size-h1-mobile);
 			}
 		}
@@ -47,15 +51,15 @@ section.wp-block-group {
 		height: 250px;
 		margin-top: 35vw;
 
-		@include for-phone-up {
+		@include breakpoints.for-phone-up {
 			margin-top: 45vw;
 		}
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			margin-top: 55vw;
 		}
 
-		@include for-tablet-landscape-up {
+		@include breakpoints.for-tablet-landscape-up {
 			height: 500px;
 			margin-top: 450px;
 		}
@@ -66,22 +70,22 @@ section.wp-block-group {
 			right: 0;
 			top: -25vw;
 
-			@include for-phone-up {
+			@include breakpoints.for-phone-up {
 				top: -40vw;
 			}
 
-			@include for-tablet-portrait-up {
+			@include breakpoints.for-tablet-portrait-up {
 				top: -50vw;
 			}
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				top: -400px;
 			}
 		}
 
 		.wp-block-image {
 
-			@include grid_container;
+			@include grid.grid_container;
 			margin-bottom: 0;
 		}
 	}

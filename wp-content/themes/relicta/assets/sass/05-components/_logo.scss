@@ -2,10 +2,12 @@
 LOGO
 ========================================================================== */
 
+@use "../01-tools/mixins/breakpoints";
+
 .c-logo {
 	transform: scale(0.8);
 
-	@include for-tablet-landscape-up {
+	@include breakpoints.for-tablet-landscape-up {
 		transform: scale(1);
 	}
 

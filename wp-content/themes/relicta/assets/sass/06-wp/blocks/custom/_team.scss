@@ -2,6 +2,9 @@
 TEAM BLOCK
 ========================================================================== */
 
+@use "../../../01-tools/mixins/breakpoints";
+@use "../../../01-tools/mixins/typography";
+
 .team {
 
 	.team-card {
@@ -16,18 +19,18 @@ TEAM BLOCK
 
 		h2 {
 
-			@include font_prop_heading(2, "medium");
+			@include typography.font_prop_heading(2, "medium");
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				order: 2;
 			}
 		}
 
 		h3 {
 
-			@include font_prop_heading(3, "light");
+			@include typography.font_prop_heading(3, "light");
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				order: 3;
 			}
 		}
@@ -35,7 +38,7 @@ TEAM BLOCK
 		&:hover,
 		&:focus {
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 
 				.wp-block-cover__gradient-background {
 					opacity: 0.5;
@@ -52,7 +55,7 @@ TEAM BLOCK
 		flex-direction: column;
 		gap: var(--spacing-l);
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			flex-direction: row;
 		}
 	}
@@ -62,7 +65,7 @@ TEAM BLOCK
 		margin-top: var(--spacing-s);
 		z-index: 1;
 
-		@include for-tablet-landscape-up {
+		@include breakpoints.for-tablet-landscape-up {
 			position: absolute;
 			margin-top: unset;
 			padding: var(--spacing-s);
@@ -79,7 +82,7 @@ TEAM BLOCK
 			flex-direction: column;
 			gap: var(--spacing-xs);
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				height: 100%;
 				justify-content: flex-end;
 			}
@@ -90,7 +93,7 @@ TEAM BLOCK
 	.wp-block-social-links {
 		margin: 0;
 
-		@include for-tablet-landscape-up {
+		@include breakpoints.for-tablet-landscape-up {
 			order: 1;
 			position: absolute;
 			top: 0;
@@ -98,7 +101,7 @@ TEAM BLOCK
 
 		.wp-social-link {
 
-			@include for-tablet-landscape-up {
+			@include breakpoints.for-tablet-landscape-up {
 				color: var(--color-white);
 			}
 		}

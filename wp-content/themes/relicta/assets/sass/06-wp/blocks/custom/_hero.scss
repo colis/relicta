@@ -2,12 +2,15 @@
 HERO BLOCK
 ========================================================================== */
 
+@use "../../../01-tools/mixins/breakpoints";
+@use "../../../01-tools/mixins/reset";
+
 section.wp-block-group.hero {
 
 	.wp-block-cover {
 		min-height: 55vh;
 
-		@include for-tablet-landscape-up {
+		@include breakpoints.for-tablet-landscape-up {
 			min-height: 100vh;
 		}
 
@@ -19,20 +22,20 @@ section.wp-block-group.hero {
 
 	h1 {
 
-		@include reset_all;
+		@include reset.reset_all;
 		font-weight: var(--font-weight-primary-bold);
 		font-size: 48px;
 		line-height: 1.25 !important;
 
-		@include for-phone-up {
+		@include breakpoints.for-phone-up {
 			font-size: 72px;
 		}
 
-		@include for-tablet-portrait-up {
+		@include breakpoints.for-tablet-portrait-up {
 			font-size: 96px;
 		}
 
-		@include for-tablet-landscape-up {
+		@include breakpoints.for-tablet-landscape-up {
 			font-size: 128px;
 		}
 	}

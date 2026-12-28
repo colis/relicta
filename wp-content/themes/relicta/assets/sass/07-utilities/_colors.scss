@@ -2,7 +2,9 @@
 COLORS UTILITIES
 ========================================================================== */
 
-@each $colorName, $colorHex in $colors {
+@use "../00-settings/colors";
+
+@each $colorName, $colorHex in colors.$colors {
 
 	.has-background,
 	.has-background-dim {

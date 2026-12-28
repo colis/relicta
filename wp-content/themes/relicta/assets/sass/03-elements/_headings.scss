@@ -2,10 +2,12 @@
 HEADINGS
 ========================================================================== */
 
+@use "../01-tools/mixins/typography";
+
 @for $i from 1 through 6 {
 
 	h#{$i} {
 
-		@include font_prop_heading( $i );
+		@include typography.font_prop_heading( $i );
 	}
 }
